@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+tests/*.blend
+tests/*.blend1
+tests/*.log
+tests/*.err
+tests/manual_state.json
